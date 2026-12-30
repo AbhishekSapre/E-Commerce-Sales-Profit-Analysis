@@ -38,3 +38,8 @@ Data analysis, data summarization, Excel reporting, dashboard development and bu
 Abhishek Sapre
 
 Aspiring Data Analyst | Excel | SQL | Python | Power BI
+
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](Dashboard_Screenshot.png)
